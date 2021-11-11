@@ -1,0 +1,1 @@
+Ovearll this year i found classes to be very helpfull and make it much easier to simplifiy code. My biggest mystake was underusing these classes which lead to me haveing alot of unnessary code
