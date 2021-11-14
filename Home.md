@@ -7,3 +7,6 @@ The player will start with a certain amount of money based on difficulty and rec
 
 The towers will be squares which shoot triangles at circles. Each tower will have 2 upgrade paths which both have diffirent attack types and abilities but follow the theme of the tower eg ice tower will follor theme of ice and sniper will follow theme of long range and accurate
 
+Final NOte
+I did followed this plan for the most part with the onloy thing that I changed is that i did not create traps as did not think it was worth the time it would have took 
+
